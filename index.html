@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panadería y Pastelería Artesanal El Trigo Dorado en La Magdalena, Sur de Quito. Pan fresco diario, tortas bajo pedido, empanadas de viento y combos escolares.">
+  <title>El Trigo Dorado | Panadería y Pastelería Artesanal</title>
+
+  <!-- Tipografías Oficiales del Manual de Marca -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Estilos Propios -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Barra de Navegación Fija (Bootstrap 5) -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm navbar-trigo" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#inicio">
+          <i class="bi bi-shop-window text-dorado"></i>
+          <span>El Trigo Dorado</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#precios">Precios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#horarios">Horarios</a></li>
+            <li class="nav-item"><a class="nav-link btn btn-dorado px-3 ms-lg-2" href="#pedidos">Hacer Pedido</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Portada -->
+    <section id="inicio" class="hero-section text-white py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="badge badge-dorado mb-3 px-3 py-2">6 años horneando en La Magdalena, Sur de Quito</span>
+            <h1 class="display-5 fw-bold mb-3">Pan fresco cada mañana y tortas artesanales bajo pedido</h1>
+            <p class="lead mb-4">
+              Elaboramos pan diario, tortas de chocolate y tres leches, empanadas de viento y combos escolares con ingredientes frescos. Haz tu pedido en línea y envíalo directo a nuestro WhatsApp.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#pedidos" class="btn btn-dorado btn-lg">
+                <i class="bi bi-whatsapp me-2"></i>Cotizar y Pedir Ahora
+              </a>
+              <a href="#precios" class="btn btn-outline-light btn-lg">
+                Ver Lista de Precios
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <article class="card-info-hero p-4 rounded-4">
+              <h2 class="h4 text-dorado mb-3"><i class="bi bi-geo-alt-fill me-2"></i>Visítanos en La Magdalena</h2>
+              <ul class="list-unstyled mb-0 d-grid gap-2">
+                <li><strong>Dirección:</strong> Av. Rodrigo de Chávez, Barrio La Magdalena, Quito.</li>
+                <li><strong>Propietario:</strong> Sr. Luis Alberto Caiza.</li>
+                <li><strong>Especialidad:</strong> Pan diario, tortas personalizadas y refrigerios escolares.</li>
+                <li><strong>Atención:</strong> Lunes a Domingo desde las 06:00.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Tarjetas de Productos (Bootstrap Grid + Cards) -->
+    <section id="productos" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Nuestras Especialidades</h2>
+          <p class="text-muted">Productos recién salidos del horno para vecinos, familias y unidades educativas del sector.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 card-producto">
+              <img src="assets/pan-diario.jpg" class="card-img-top img-producto" alt="Canasta de pan fresco diario artesanal: pan de agua, enrollado e integral">
+              <div class="card-body d-flex flex-column">
+                <span class="categoria-tag mb-2">Pan Diario</span>
+                <h3 class="h5 card-title">Pan Fresco Diario</h3>
+                <p class="card-text flex-grow-1">Pan de agua, enrollado de queso, integral y cachos horneados en tandas de mañana y tarde.</p>
+                <p class="precio-destacado mb-0">Desde $0,15</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 card-producto">
+              <img src="assets/tortas.jpg" class="card-img-top img-producto" alt="Torta artesanal de chocolate y tres leches decorada bajo pedido">
+              <div class="card-body d-flex flex-column">
+                <span class="categoria-tag mb-2">Tortas</span>
+                <h3 class="h5 card-title">Tortas Bajo Pedido</h3>
+                <p class="card-text flex-grow-1">Tortas de chocolate y tres leches para cumpleaños y eventos familiares (12 a 24 porciones).</p>
+                <p class="precio-destacado mb-0">Desde $18,00</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 card-producto">
+              <img src="assets/empanadas.jpg" class="card-img-top img-producto" alt="Empanadas de viento doradas con queso y bocaditos surtidos">
+              <div class="card-body d-flex flex-column">
+                <span class="categoria-tag mb-2">Empanadas y Bocaditos</span>
+                <h3 class="h5 card-title">Empanadas y Bocaditos</h3>
+                <p class="card-text flex-grow-1">Empanadas de viento crujientes y bandejas de bocaditos salados o dulces para reuniones.</p>
+                <p class="precio-destacado mb-0">Desde $0,85</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 card-producto">
+              <img src="assets/combos.jpg" class="card-img-top img-producto" alt="Combos escolares y docentes con pan enrollado, empanada y sánduche">
+              <div class="card-body d-flex flex-column">
+                <span class="categoria-tag mb-2">Combos Escolares</span>
+                <h3 class="h5 card-title">Combos Institucionales</h3>
+                <p class="card-text flex-grow-1">Refrigerios listos para estudiantes y docentes de unidades educativas del sur de Quito.</p>
+                <p class="precio-destacado mb-0">Desde $1,25</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabla de Precios Filtrable -->
+    <section id="precios" class="py-5 bg-crema-alt">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3">
+          <div>
+            <h2 class="section-title mb-1">Catálogo y Lista de Precios</h2>
+            <p class="text-muted mb-0">Filtra por categoría para encontrar rápidamente lo que necesitas.</p>
+          </div>
+          <div class="btn-group flex-wrap" role="group" aria-label="Filtrar productos por categoría">
+            <button type="button" class="btn btn-filtro active" data-categoria="todos">Todos</button>
+            <button type="button" class="btn btn-filtro" data-categoria="pan">Pan Diario</button>
+            <button type="button" class="btn btn-filtro" data-categoria="tortas">Tortas</button>
+            <button type="button" class="btn btn-filtro" data-categoria="empanadas">Empanadas</button>
+            <button type="button" class="btn btn-filtro" data-categoria="combos">Combos</button>
+          </div>
+        </div>
+
+        <div class="table-responsive shadow-sm rounded-3">
+          <table class="table table-hover align-middle mb-0 tabla-trigo" id="tablaPrecios">
+            <thead>
+              <tr>
+                <th scope="col">Producto</th>
+                <th scope="col">Categoría</th>
+                <th scope="col">Presentación / Detalle</th>
+                <th scope="col" class="text-end">Precio (USD)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-categoria="pan">
+                <td class="fw-semibold">Pan de Agua Tradicional</td>
+                <td>Pan Diario</td>
+                <td>Unidad recién horneada</td>
+                <td class="text-end fw-bold">$0,15</td>
+              </tr>
+              <tr data-categoria="pan">
+                <td class="fw-semibold">Pan Enrollado de Queso</td>
+                <td>Pan Diario</td>
+                <td>Unidad con queso fresco</td>
+                <td class="text-end fw-bold">$0,35</td>
+              </tr>
+              <tr data-categoria="pan">
+                <td class="fw-semibold">Pan Integral Artesanal</td>
+                <td>Pan Diario</td>
+                <td>Unidad con harina integral</td>
+                <td class="text-end fw-bold">$0,30</td>
+              </tr>
+              <tr data-categoria="pan">
+                <td class="fw-semibold">Cachos de Mantequilla</td>
+                <td>Pan Diario</td>
+                <td>Unidad horneada</td>
+                <td class="text-end fw-bold">$0,35</td>
+              </tr>
+              <tr data-categoria="tortas">
+                <td class="fw-semibold">Torta de Chocolate</td>
+                <td>Tortas</td>
+                <td>12 porciones (bajo pedido, 24 h antes)</td>
+                <td class="text-end fw-bold">$18,00</td>
+              </tr>
+              <tr data-categoria="tortas">
+                <td class="fw-semibold">Torta Tres Leches</td>
+                <td>Tortas</td>
+                <td>12 porciones (bajo pedido, 24 h antes)</td>
+                <td class="text-end fw-bold">$20,00</td>
+              </tr>
+              <tr data-categoria="empanadas">
+                <td class="fw-semibold">Empanada de Viento</td>
+                <td>Empanadas</td>
+                <td>Unidad con queso y azúcar espolvoreada</td>
+                <td class="text-end fw-bold">$0,85</td>
+              </tr>
+              <tr data-categoria="empanadas">
+                <td class="fw-semibold">Bandeja de Bocaditos Surtidos</td>
+                <td>Empanadas</td>
+                <td>Docena (12 unidades dulces o saladas)</td>
+                <td class="text-end fw-bold">$6,00</td>
+              </tr>
+              <tr data-categoria="combos">
+                <td class="fw-semibold">Combo Básico Escolar</td>
+                <td>Combos</td>
+                <td>1 pan enrollado de queso + 1 empanada de pollo</td>
+                <td class="text-end fw-bold">$1,25</td>
+              </tr>
+              <tr data-categoria="combos">
+                <td class="fw-semibold">Combo Docente</td>
+                <td>Combos</td>
+                <td>1 sánduche de jamón y queso + 1 porción de torta</td>
+                <td class="text-end fw-bold">$2,00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabla de Horarios y Ubicación -->
+    <section id="horarios" class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <h2 class="section-title mb-3">Horarios de Atención y Horneado</h2>
+            <p class="text-muted">Horneamos en dos tandas diarias para garantizar pan calientito en la mañana y en la tarde.</p>
+            <div class="table-responsive shadow-sm rounded-3">
+              <table class="table table-bordered align-middle mb-0 tabla-trigo">
+                <thead>
+                  <tr>
+                    <th scope="col">Día</th>
+                    <th scope="col">Horario de Atención</th>
+                    <th scope="col">Tandas de Pan Caliente</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="fw-semibold">Lunes a Viernes</td>
+                    <td>06:00 – 20:30</td>
+                    <td>06:15 y 16:30</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-semibold">Sábados</td>
+                    <td>06:30 – 20:00</td>
+                    <td>06:45 y 16:00</td>
+                  </tr>
+                  <tr>
+                    <td class="fw-semibold">Domingos y Feriados</td>
+                    <td>07:00 – 14:00</td>
+                    <td>07:15</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="caja-ubicacion p-4 rounded-4">
+              <h3 class="h4 text-cafe mb-3"><i class="bi bi-compass me-2 text-dorado"></i>¿Cómo encontrarnos?</h3>
+              <p class="mb-2"><strong>Dirección:</strong> Av. Rodrigo de Chávez, Barrio La Magdalena, Sur de Quito, Pichincha.</p>
+              <p class="mb-2"><strong>Cobertura de entregas:</strong> Barrio La Magdalena, Villaflora, Chimbacalle y unidades educativas cercanas.</p>
+              <p class="mb-0"><strong>Pedidos para escuelas:</strong> Entregamos cotización formal en formato oficial y muestra previa sin compromiso.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de Pedidos con Validaciones Nativas HTML5 + Aviso LOPDP -->
+    <section id="pedidos" class="py-5 bg-crema-alt">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card border-0 shadow rounded-4 p-4 p-md-5">
+              <h2 class="section-title mb-2">Haz tu Pedido en Línea</h2>
+              <p class="text-muted mb-4">Completa los datos para calcular el monto estimado y enviar tu pedido organizado directamente a nuestro WhatsApp.</p>
+
+              <form id="formPedido" class="row g-3" novalidate>
+                <div class="col-md-6">
+                  <label for="nombreCliente" class="form-label fw-semibold">Nombre completo *</label>
+                  <input type="text" class="form-control" id="nombreCliente" name="nombreCliente"
+                    placeholder="Ej. María Fernanda López" minlength="3" maxlength="80" required>
+                  <div class="invalid-feedback">Ingresa tu nombre completo (mínimo 3 caracteres).</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="telefonoCliente" class="form-label fw-semibold">Teléfono / WhatsApp *</label>
+                  <input type="tel" class="form-control" id="telefonoCliente" name="telefonoCliente"
+                    placeholder="Ej. 0987654321" pattern="^09[0-9]{8}$" required>
+                  <div class="invalid-feedback">Ingresa un celular ecuatoriano válido de 10 dígitos (ej. 0987654321).</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="correoCliente" class="form-label fw-semibold">Correo electrónico *</label>
+                  <input type="email" class="form-control" id="correoCliente" name="correoCliente"
+                    placeholder="correo@ejemplo.com" required>
+                  <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="fechaEntrega" class="form-label fw-semibold">Fecha de entrega *</label>
+                  <input type="date" class="form-control" id="fechaEntrega" name="fechaEntrega" required>
+                  <div class="invalid-feedback">Selecciona una fecha válida para tu entrega.</div>
+                </div>
+
+                <div class="col-md-8">
+                  <label for="productoSelect" class="form-label fw-semibold">Producto principal *</label>
+                  <select class="form-select" id="productoSelect" name="productoSelect" required>
+                    <option value="" selected disabled>Selecciona un producto...</option>
+                    <option value="Torta de Chocolate (12 porciones)" data-precio="18.00">Torta de Chocolate (12 porciones) — $18,00</option>
+                    <option value="Torta Tres Leches (12 porciones)" data-precio="20.00">Torta Tres Leches (12 porciones) — $20,00</option>
+                    <option value="Bandeja de Bocaditos Surtidos (x12)" data-precio="6.00">Bandeja de Bocaditos Surtidos (x12) — $6,00</option>
+                    <option value="Empanada de Viento" data-precio="0.85">Empanada de Viento — $0,85</option>
+                    <option value="Combo Básico Escolar" data-precio="1.25">Combo Básico Escolar — $1,25</option>
+                    <option value="Combo Docente" data-precio="2.00">Combo Docente — $2,00</option>
+                    <option value="Pan Enrollado de Queso" data-precio="0.35">Pan Enrollado de Queso — $0,35</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona el producto que deseas encargar.</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label for="cantidadProducto" class="form-label fw-semibold">Cantidad *</label>
+                  <input type="number" class="form-control" id="cantidadProducto" name="cantidadProducto"
+                    value="1" min="1" max="200" required>
+                  <div class="invalid-feedback">Ingresa una cantidad entre 1 y 200.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="direccionEntrega" class="form-label fw-semibold">Dirección de entrega o retiro en local *</label>
+                  <input type="text" class="form-control" id="direccionEntrega" name="direccionEntrega"
+                    placeholder="Ej. Retiro en local / Av. Rodrigo de Chávez y calle..." minlength="5" required>
+                  <div class="invalid-feedback">Indica si retiras en el local o escribe tu dirección en el sector.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="notasPedido" class="form-label fw-semibold">Notas adicionales (opcional)</label>
+                  <textarea class="form-control" id="notasPedido" name="notasPedido" rows="2"
+                    placeholder="Ej. Dedicatoria para torta, hora aproximada de retiro..."></textarea>
+                </div>
+
+                <!-- Caja de Estimado en Tiempo Real -->
+                <div class="col-12">
+                  <div class="resumen-estimado d-flex justify-content-between align-items-center p-3 rounded-3">
+                    <span class="fw-semibold">Total estimado del pedido:</span>
+                    <span class="fs-4 fw-bold text-cafe" id="totalEstimado">$0,00</span>
+                  </div>
+                </div>
+
+                <!-- Casilla Obligatoria LOPDP -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="aceptaLopdp" required>
+                    <label class="form-check-label small" for="aceptaLopdp">
+                      Acepto el <a href="#" data-bs-toggle="modal" data-bs-target="#modalLopdp" class="link-trigo fw-semibold">Aviso de Privacidad y Protección de Datos (LOPDP)</a>. Autorizo el uso de mi nombre, teléfono y dirección únicamente para gestionar este pedido. *
+                    </label>
+                    <div class="invalid-feedback">Debes aceptar el aviso de privacidad LOPDP para enviar tu pedido.</div>
+                  </div>
+                </div>
+
+                <div class="col-12 d-grid d-md-flex gap-2 pt-2">
+                  <button type="submit" class="btn btn-dorado btn-lg flex-grow-1">
+                    <i class="bi bi-whatsapp me-2"></i>Enviar Pedido por WhatsApp
+                  </button>
+                  <button type="reset" class="btn btn-outline-secondary btn-lg" id="btnLimpiar">Limpiar</button>
+                </div>
+              </form>
+
+              <!-- Vista previa del mensaje generado -->
+              <div id="resultadoPedido" class="alert alert-success mt-4 d-none" role="alert"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="footer-trigo text-white py-4">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6">
+          <p class="mb-1 fw-bold">Panadería y Pastelería Artesanal "El Trigo Dorado"</p>
+          <p class="small mb-0 text-crema-suave">Av. Rodrigo de Chávez, La Magdalena — Sur de Quito, Ecuador.</p>
+        </div>
+        <div class="col-md-6 text-md-end small">
+          <p class="mb-1">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#modalLopdp" class="text-dorado text-decoration-none">Política de Datos Personales (LOPDP)</a>
+          </p>
+          <p class="mb-0 text-crema-suave">Proyecto Kit Digital — Equipo Los Panas Digitales (IST Yavirac, 2026-2)</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Aviso de Privacidad LOPDP -->
+  <div class="modal fade" id="modalLopdp" tabindex="-1" aria-labelledby="modalLopdpLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-cafe text-white">
+          <h3 class="modal-title h5" id="modalLopdpLabel">Aviso de Privacidad — LOPDP (Ecuador)</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body small">
+          <p>En cumplimiento de los <strong>Artículos 1 al 4 de la Ley Orgánica de Protección de Datos Personales (LOPDP)</strong> del Ecuador, la Panadería y Pastelería Artesanal <strong>"El Trigo Dorado"</strong> informa que los datos recopilados en este formulario (nombre, teléfono, correo y dirección de entrega) se utilizan exclusivamente para coordinar y entregar su pedido.</p>
+          <ul>
+            <li>No compartimos ni vendemos sus datos personales a terceros.</li>
+            <li>No almacenamos su información en servidores externos a través de esta página web.</li>
+            <li><strong>Derecho de eliminación:</strong> Puede solicitar el borrado total de sus datos enviando el mensaje <em>"Eliminar mis datos"</em> a nuestro WhatsApp oficial; la eliminación se ejecutará en un máximo de 5 días hábiles.</li>
+          </ul>
+          <p class="text-muted mb-0"><em>Nota: Este aviso responde a buenas prácticas académicas de protección de datos y no constituye asesoría legal formal.</em></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dorado" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script Propio -->
+  <script src="js/main.js"></script>
+</body>
+</html>
