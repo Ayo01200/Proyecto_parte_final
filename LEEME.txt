@@ -1,0 +1,7 @@
+Coloca aquí tus fotos reales con estos nombres exactos para que la página las cargue automáticamente:
+- pan-diario.jpg
+- tortas.jpg
+- empanadas.jpg
+- combos.jpg
+
+Si aún no colocas las fotos, la página mostrará tarjetas decoradas con los colores oficiales de El Trigo Dorado de forma automática.
